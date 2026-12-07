@@ -38,6 +38,6 @@
     "*.{ts,tsx,js,jsx,mjs,cjs,json,jsonc,md,yaml,yml}": "oxfmt"
   },
   "volta": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   }
 }

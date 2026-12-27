@@ -32,7 +32,7 @@
     "oxfmt": "^0.68.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,mjs,cjs,json,jsonc,md,yaml,yml}": "oxfmt"
